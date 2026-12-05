@@ -1,0 +1,5 @@
+GitHub-safe project package.
+
+Do not commit .env or utility.db. Add BOT_TOKEN, TAVILY_API_KEY and TIMEZONE as environment variables in the hosting dashboard.
+
+IMPORTANT: this version starts the bot with Telegram long polling (dp.start_polling). Render free Web Services expect an HTTP service and free Background Workers are not available. This project needs a webhook/HTTP adaptation and persistent database storage before reliable deployment on Render. Do not set `python main.py` as a free Web Service start command as-is.
